@@ -1052,8 +1052,14 @@ try{u=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
 var got=false;keys.forEach(function(k){if(p.get(k)){if(!got){u={};got=true}u[k]=p.get(k)}});
 if(got){try{localStorage.setItem(K,JSON.stringify(u))}catch(e){}}
 if(!u.utm_source){var r=document.referrer;u={utm_source:r&&r.indexOf(location.hostname)<0?(new URL(r)).hostname.replace(/^www\./,""):"website",utm_medium:r&&r.indexOf(location.hostname)<0?"referral":"direct"}}
-function tag(a){try{var url=new URL(a.href);if(url.hostname.indexOf("whop.com")<0||url.pathname.indexOf("/checkout")<0)return;Object.keys(u).forEach(function(k){if(!url.searchParams.get(k))url.searchParams.set(k,u[k])});if(!url.searchParams.get("utm_content"))url.searchParams.set("utm_content",(location.pathname.replace(/\//g,"")||"home"));a.href=url.toString()}catch(e){}}
-function run(){document.querySelectorAll('a[href*="whop.com/checkout"]').forEach(tag)}
+// Add Kenny's affiliate code only while a visitor clicks on from his link. Arriving from anywhere else leaves the site's own links alone.
+var AK="fpu_aff",ME="tradewithkenny",aff="";
+function partner(){var c=p.get("a"),inside=false;try{inside=new URL(document.referrer).hostname===location.hostname}catch(e){}
+document.querySelectorAll('a[href*="whop.com/checkout"]').forEach(function(l){c=c||new URL(l.href).searchParams.get("a")});
+if(c===ME)aff=ME;
+try{if(c===ME)sessionStorage.setItem(AK,"1");else if(c||!inside)sessionStorage.removeItem(AK);else if(sessionStorage.getItem(AK))aff=ME}catch(e){}}
+function tag(a){try{var url=new URL(a.href);if(url.hostname.indexOf("whop.com")<0||url.pathname.indexOf("/checkout")<0)return;if(aff&&!url.searchParams.get("a"))url.searchParams.set("a",aff);Object.keys(u).forEach(function(k){if(!url.searchParams.get(k))url.searchParams.set(k,u[k])});if(!url.searchParams.get("utm_content"))url.searchParams.set("utm_content",(location.pathname.replace(/\//g,"")||"home"));a.href=url.toString()}catch(e){}}
+function run(){partner();document.querySelectorAll('a[href*="whop.com/checkout"]').forEach(tag)}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="whop.com/checkout"]');if(a){tag(a);try{window.whop&&whop.track("checkout_click",{href:a.href})}catch(x){}}},true);
 })();
