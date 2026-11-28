@@ -19,6 +19,7 @@ Full Port University teaches options trading from zero. The core is a Discord co
 ## Beginner guides (educational)
 - [Options trading for beginners: the complete pillar guide.](https://www.fullportuniversity.com/options-trading-for-beginners)
 - [How to start trading options with $500.](https://www.fullportuniversity.com/options-trading-with-500-dollars)
+- [How much money do you need to start trading options?](https://www.fullportuniversity.com/how-much-money-to-start-trading-options)
 - [How to read an options chain on Robinhood and Webull.](https://www.fullportuniversity.com/how-to-read-an-options-chain)
 - [What DTE (days to expiration) means and how it changes risk.](https://www.fullportuniversity.com/dte-meaning-options)
 - [Why most beginner options traders lose money.](https://www.fullportuniversity.com/why-options-traders-lose-money)
