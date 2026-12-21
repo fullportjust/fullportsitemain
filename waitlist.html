@@ -304,10 +304,10 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 .bigvid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .results{margin-top:16px}
 .res p{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.5}
-.proof3{display:grid;grid-template-columns:1.3fr 1fr 1.3fr;gap:12px;margin-top:12px;align-items:center}
-.proof3 figure{margin:0;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--surface)}
-.proof3 img{width:100%;height:auto;display:block}
-@media (max-width:860px){.proof3{grid-template-columns:1fr}}
+.proof3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.proof3 figure{margin:0;height:230px;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:#111418;display:flex;align-items:center;justify-content:center;padding:8px}
+.proof3 img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+@media (max-width:860px){.proof3{grid-template-columns:1fr}.proof3 figure{height:200px}}
 </style>
 <script type="application/ld+json">
 {
@@ -389,9 +389,9 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
         <div class="res reveal"><div class="who">Mike</div><div class="num">$6,750 payout</div><p>An $18,452 day, then his first payout: $6,750.</p></div>
       </div>
       <div class="proof3">
-        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Shin's account: +$16,405" loading="lazy" width="820" height="371" /></figure>
-        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike's payout: $6,750" loading="lazy" width="606" height="685" /></figure>
-        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani's payout request: $3,150" loading="lazy" width="633" height="76" /></figure>
+        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Shin's account: +$16,405" loading="lazy" /></figure>
+        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike's payout: $6,750" loading="lazy" /></figure>
+        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani's payout request: $3,150" loading="lazy" /></figure>
       </div>
     </div>
   </section>
