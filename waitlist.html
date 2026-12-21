@@ -308,6 +308,12 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 .proof3 figure{margin:0;height:230px;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:#111418;display:flex;align-items:center;justify-content:center;padding:8px}
 .proof3 img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
 @media (max-width:860px){.proof3{grid-template-columns:1fr}.proof3 figure{height:200px}}
+.wall figcaption span{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted2);margin-right:6px}
+.pains{grid-template-columns:repeat(2,1fr);max-width:none;gap:16px;margin-top:30px}
+.pain{padding:22px 22px;font-size:17px;border-color:var(--line2);border-radius:var(--r)}
+.pain .x{width:42px;height:42px;font-size:24px}
+.close-line{max-width:none;margin-top:28px;padding:22px 24px;border-left:3px solid var(--green);background:var(--surface);border-radius:12px}
+@media (max-width:860px){.pains{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -380,18 +386,22 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     </div>
   </section>
 
-  <!-- RESULTS -->
-  <section class="band" style="padding:30px 0">
+  <!-- STUDENT RESULTS -->
+  <section class="band" style="padding-top:36px">
     <div class="wrap">
-      <div class="results" style="margin-top:0">
-        <div class="res reveal"><div class="who">Shin</div><div class="num">+$16,405</div><p>21, in college. Blew up his savings on options. Now up $16,405.</p></div>
-        <div class="res reveal"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div><p>Trades part-time. From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
-        <div class="res reveal"><div class="who">Mike</div><div class="num">$6,750 payout</div><p>An $18,452 day, then his first payout: $6,750.</p></div>
+      <div class="reveal">
+        <div class="kicker">Student results &middot; Nov&ndash;Dec 2026</div>
+        <h2>Last month's wins, straight from our Discord.</h2>
       </div>
-      <div class="proof3">
-        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Shin's account: +$16,405" /></figure>
-        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike's payout: $6,750" /></figure>
-        <figure class="reveal"><img src="/img/proof/mani-day-528.jpg" alt="Mani, done for the day: $528" /></figure>
+      <div class="wall">
+        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Shin, Dec 10: Account up +$16,405" /><figcaption><span>Shin, Dec 10</span> Account up <b>+$16,405</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/mike-18452.jpg" alt="Mike, Nov 5: Total net P&amp;L: $18,452" /><figcaption><span>Mike, Nov 5</span> Total net P&amp;L: <b>$18,452</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike, Dec 9: Payout: $6,750" /><figcaption><span>Mike, Dec 9</span> Payout: <b>$6,750</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/shin-payout-3150.jpg" alt="Shin, Dec 8: First payout: $3,150" /><figcaption><span>Shin, Dec 8</span> First payout: <b>$3,150</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani, Dec 1: Payout request: $3,150" /><figcaption><span>Mani, Dec 1</span> Payout request: <b>$3,150</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/shin-day-1522.jpg" alt="Shin, Dec 11: Day: $1,522" /><figcaption><span>Shin, Dec 11</span> Day: <b>$1,522</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/mani-day-528.jpg" alt="Mani, Dec 2: Done for the day: $528" /><figcaption><span>Mani, Dec 2</span> Done for the day: <b>$528</b></figcaption></figure>
+        <figure class="reveal"><img src="/img/proof/mike-up-28k.jpg" alt="Mike, Nov 10: Up 28K in his best week" /><figcaption><span>Mike, Nov 10</span> <b>Up 28K</b> in his best week</figcaption></figure>
       </div>
     </div>
   </section>
@@ -400,8 +410,8 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
   <section class="band">
     <div class="wrap">
       <div class="reveal">
-        <h2>Sound familiar?</h2>
-        <p class="intro">Most traders who come to us have the same story.</p>
+        <div class="kicker">Sound familiar?</div>
+        <h2>Most traders who come to us have the same story.</h2>
       </div>
       <div class="pains">
         <div class="pain reveal"><span class="x" aria-hidden="true">&#10005;</span><span>You've watched hundreds of hours of YouTube.</span></div>
