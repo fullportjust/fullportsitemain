@@ -314,6 +314,17 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 .pain .x{width:42px;height:42px;font-size:24px}
 .close-line{max-width:none;margin-top:28px;padding:22px 24px;border-left:3px solid var(--green);background:var(--surface);border-radius:12px}
 @media (max-width:860px){.pains{grid-template-columns:1fr}}
+/* mobile: proof wall as a swipe row; keep the 100-traders badge */
+@media (max-width:860px){
+  .wall{column-count:auto;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px;margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px;scrollbar-width:none}
+  .wall::-webkit-scrollbar{display:none}
+  .wall figure{flex:0 0 84%;margin:0;scroll-snap-align:center;display:flex;flex-direction:column}
+  .wall figure img{height:300px;width:100%;object-fit:contain;background:#111418}
+  .wall figcaption{margin-top:auto}
+  .swipe-hint{display:block!important}
+  .bar .chip{display:inline-block!important;font-size:10px;padding:6px 9px;letter-spacing:.05em}
+  .brand b{font-size:14px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -393,6 +404,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
         <div class="kicker">Student results &middot; December 2026</div>
         <h2>December's wins, straight from our Discord.</h2>
       </div>
+      <p class="swipe-hint" style="display:none;margin:-6px 0 12px;font-family:var(--f-mono);font-size:12px;color:var(--muted)">Swipe for more &rarr;</p>
       <div class="wall">
         <figure class="reveal"><img src="/img/proof/dec-shin-17001.jpg" alt="Shin, Dec 10: Total net P&amp;L: $17,001" /><figcaption><span>Shin, Dec 10</span> Total net P&amp;L: <b>$17,001</b></figcaption></figure>
         <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike, Dec 9: Payout: $6,750" /><figcaption><span>Mike, Dec 9</span> Payout: <b>$6,750</b></figcaption></figure>
