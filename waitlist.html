@@ -304,6 +304,10 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 .bigvid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .results{margin-top:16px}
 .res p{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.5}
+.proof3{display:grid;grid-template-columns:1.3fr 1fr 1.3fr;gap:12px;margin-top:12px;align-items:center}
+.proof3 figure{margin:0;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--surface)}
+.proof3 img{width:100%;height:auto;display:block}
+@media (max-width:860px){.proof3{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -314,9 +318,6 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Event", "name": "January 2027 Full Port Trading Mastermind", "description": "Free 4-week live trading cohort with Justin and Kenny. Kicks off live on YouTube.", "startDate": "2027-01-10T15:00:00-08:00", "endDate": "2027-02-05T23:59:00-08:00", "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "VirtualLocation", "url": "https://youtube.com/live/JV-YnoHDJvM"}, "organizer": {"@type": "Organization", "name": "Full Port University", "url": "https://www.fullportuniversity.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.fullportuniversity.com/waitlist"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 4-week cohort costs nothing. Sign up with your name and email and you're in."}}, {"@type": "Question", "name": "How much time do I need?", "acceptedAnswer": {"@type": "Answer", "text": "About 1 hour a day. Classes run live at the market open with Justin and Kenny."}}, {"@type": "Question", "name": "Do I need trading experience?", "acceptedAnswer": {"@type": "Answer", "text": "No. The cohort is built for beginners. We start from how to read a chart and build up from there."}}, {"@type": "Question", "name": "What happens after the 4 weeks?", "acceptedAnswer": {"@type": "Answer", "text": "You'll have a routine you can run on your own. On the last class we'll show you how to keep trading with the Full Port community."}}]}
 </script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -379,18 +380,18 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     </div>
   </section>
 
-  <!-- STUDENT STORIES -->
-  <section class="band" style="padding-top:36px">
+  <!-- RESULTS -->
+  <section class="band" style="padding:30px 0">
     <div class="wrap">
-      <div class="reveal">
-        <div class="kicker">Student stories</div>
-        <h2>I asked my students the hard questions.</h2>
-      </div>
-      <div class="bigvid reveal"><iframe src="https://www.youtube-nocookie.com/embed/kRNTDfdWGik?rel=0&amp;modestbranding=1&amp;playsinline=1" title="I asked my students the hard questions" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      <div class="results">
+      <div class="results" style="margin-top:0">
         <div class="res reveal"><div class="who">Shin</div><div class="num">+$16,405</div><p>21, in college. Blew up his savings on options. Now up $16,405.</p></div>
         <div class="res reveal"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div><p>Trades part-time. From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
         <div class="res reveal"><div class="who">Mike</div><div class="num">$6,750 payout</div><p>An $18,452 day, then his first payout: $6,750.</p></div>
+      </div>
+      <div class="proof3">
+        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Shin's account: +$16,405" loading="lazy" width="820" height="371" /></figure>
+        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike's payout: $6,750" loading="lazy" width="606" height="685" /></figure>
+        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani's payout request: $3,150" loading="lazy" width="633" height="76" /></figure>
       </div>
     </div>
   </section>
@@ -445,26 +446,6 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     </div>
   </section>
 
-  <!-- STUDENT PROFITS -->
-  <section class="band">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="kicker">Student profits</div>
-        <h2>Straight from our Discord.</h2>
-      </div>
-      <div class="wall">
-        <figure class="reveal"><img src="/img/proof/shin-account-16405.jpg" alt="Student proof: Shin's account: +$16,405" loading="lazy" width="820" height="371" /><figcaption>Shin's account: <b>+$16,405</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mike-18452.jpg" alt="Student proof: Mike's day: $18,452" loading="lazy" width="900" height="518" /><figcaption>Mike's day: <b>$18,452</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/shin-payout-3150.jpg" alt="Student proof: Shin's first payout: $3,150" loading="lazy" width="640" height="466" /><figcaption>Shin's first payout: <b>$3,150</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Student proof: Mike's payout: $6,750" loading="lazy" width="606" height="685" /><figcaption>Mike's payout: <b>$6,750</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mani-day-528.jpg" alt="Student proof: Mani, done for the day: $528" loading="lazy" width="633" height="257" /><figcaption>Mani, done for the day: <b>$528</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mike-up-28k.jpg" alt="Student proof: Mike: up 28K in his best week" loading="lazy" width="900" height="212" /><figcaption>Mike: <b>up 28K</b> in his best week</figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/shin-day-1522.jpg" alt="Student proof: Shin's day: $1,522" loading="lazy" width="640" height="164" /><figcaption>Shin's day: <b>$1,522</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Student proof: Mani's payout request: $3,150" loading="lazy" width="633" height="76" /><figcaption>Mani's payout request: <b>$3,150</b></figcaption></figure>
-      </div>
-    </div>
-  </section>
-
   <!-- HOW IT WORKS -->
   <section class="band">
     <div class="wrap">
@@ -476,22 +457,6 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
         <div class="step reveal"><div class="when">Today</div><div><h3>Sign up</h3><p>Add your name and email. We send you the live link and reminders.</p></div></div>
         <div class="step reveal"><div class="when">Sun, Jan 10</div><div><h3>Live stream</h3><p>We kick off live on YouTube at 3 PM PT and walk you through the 4 weeks.</p></div></div>
         <div class="step reveal"><div class="when">Jan 11 &ndash; Feb 5</div><div><h3>4-week cohort</h3><p>100 traders, live classes with Justin and Kenny, about 1 hour a day at the open.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="band">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="kicker">FAQ</div>
-        <h2>Questions, answered.</h2>
-      </div>
-      <div class="faqs">
-        <details class="reveal" open><summary>Is it really free?</summary><p>Yes. The 4-week cohort costs nothing. Sign up with your name and email and you're in.</p></details>
-        <details class="reveal"><summary>How much time do I need?</summary><p>About 1 hour a day. Classes run live at the market open with Justin and Kenny.</p></details>
-        <details class="reveal"><summary>Do I need trading experience?</summary><p>No. The cohort is built for beginners. We start from how to read a chart and build up from there.</p></details>
-        <details class="reveal"><summary>What happens after the 4 weeks?</summary><p>You'll have a routine you can run on your own. On the last class we'll show you how to keep trading with the Full Port community.</p></details>
       </div>
     </div>
   </section>
