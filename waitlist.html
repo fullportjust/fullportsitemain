@@ -293,6 +293,13 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
   .wall{column-count:2}
 }
 @media (max-width:520px){ .wall{column-count:1} }
+.story .res-top{padding:16px 16px 12px;text-align:center;border-bottom:1px solid var(--line)}
+.story .who{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.story .num{font-family:var(--f-display);font-weight:700;font-size:clamp(22px,2.4vw,28px);color:var(--green);margin-top:4px;line-height:1.15}
+.story .num .neg{color:#ff6b6b}.story .num .arr{color:var(--muted);font-size:.7em;margin:0 6px}
+.story .vv{aspect-ratio:9/16;background:#000;position:relative}
+.story .vv iframe,.story .vv video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover}
+@media (max-width:860px){.stories{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}}
 </style>
 <script type="application/ld+json">
 {
@@ -367,13 +374,17 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     </div>
   </section>
 
-  <!-- RESULTS BAR -->
-  <section class="band" style="padding:30px 0">
+  <!-- STUDENT STORIES -->
+  <section class="band" style="padding-top:36px">
     <div class="wrap">
-      <div class="results">
-        <div class="res reveal"><div class="who">Shin</div><div class="num">+$16,405</div></div>
-        <div class="res reveal"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div></div>
-        <div class="res reveal"><div class="who">Mike</div><div class="num">$6,750 payout</div></div>
+      <div class="reveal">
+        <div class="kicker">Student stories</div>
+        <h2>Hear it from them.</h2>
+      </div>
+      <div class="stories">
+        <div class="story reveal"><div class="res-top"><div class="who">Shin</div><div class="num">+$16,405</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/_OICP5vucUQ?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Shin's story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>21, in college. Blew up his savings on options. Now up $16,405.</p></div>
+        <div class="story reveal"><div class="res-top"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div></div><div class="vv"><video src="/img/stories/mani.mp4" poster="/img/stories/mani.jpg" controls playsinline preload="none"></video></div><p>Trades part-time. From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
+        <div class="story reveal"><div class="res-top"><div class="who">Mike</div><div class="num">$6,750 payout</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/_bAzd_GTvrc?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Mike's story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>An $18,452 day, then his first payout: $6,750.</p></div>
       </div>
     </div>
   </section>
@@ -424,21 +435,6 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
           <h3>The community</h3>
           <p>Trade alongside other students and members who are already winning, and ask questions any day.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STUDENT STORIES -->
-  <section class="band">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="kicker">Student stories</div>
-        <h2>Hear it from them.</h2>
-      </div>
-      <div class="stories">
-        <div class="story reveal"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/wf8TuWBjC0o?rel=0&amp;modestbranding=1" title="Shin's story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p><b>Shin, 21, in college.</b> Blew up his savings on options. Now up $16,405.</p></div>
-        <div class="story reveal"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/IZQsAhVqmtw?rel=0&amp;modestbranding=1" title="Mani's story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p><b>Mani, trades part-time.</b> From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
-        <div class="story reveal"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/5TQ5XEO_fE4?rel=0&amp;modestbranding=1" title="Mike's story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p><b>Mike.</b> An $18,452 day, then a $6,750 payout.</p></div>
       </div>
     </div>
   </section>
