@@ -9,7 +9,11 @@
     { "source": "/category/:path*", "destination": "/", "permanent": true },
     { "source": "/tag/:path*", "destination": "/", "permanent": true },
     { "source": "/author/:path*", "destination": "/", "permanent": true },
-    { "source": "/free", "destination": "/", "permanent": true }
+    { "source": "/free", "destination": "/", "permanent": true },
+    { "source": "/inner-circle", "destination": "/innercircle", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/innercircle", "destination": "https://fpu-innercircle.vercel.app/" }
   ],
   "headers": [
     {
