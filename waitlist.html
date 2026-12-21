@@ -300,6 +300,10 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 .story .vv{aspect-ratio:16/9;background:#000;position:relative}
 .story .vv iframe,.story .vv video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover}
 @media (max-width:860px){.stories{grid-template-columns:1fr}}
+.bigvid{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#000;margin-top:24px}
+.bigvid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.results{margin-top:16px}
+.res p{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.5}
 </style>
 <script type="application/ld+json">
 {
@@ -380,12 +384,13 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     <div class="wrap">
       <div class="reveal">
         <div class="kicker">Student stories</div>
-        <h2>Hear it from them.</h2>
+        <h2>I asked my students the hard questions.</h2>
       </div>
-      <div class="stories">
-        <div class="story reveal"><div class="res-top"><div class="who">Shin</div><div class="num">+$16,405</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/wf8TuWBjC0o?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Shin's full interview" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>21, in college. Blew up his savings on options. Now up $16,405.</p></div>
-        <div class="story reveal"><div class="res-top"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/IZQsAhVqmtw?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Mani's full interview" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>Trades part-time. From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
-        <div class="story reveal"><div class="res-top"><div class="who">Mike</div><div class="num">$6,750 payout</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/5TQ5XEO_fE4?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Mike's full interview" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>An $18,452 day, then his first payout: $6,750.</p></div>
+      <div class="bigvid reveal"><iframe src="https://www.youtube-nocookie.com/embed/kRNTDfdWGik?rel=0&amp;modestbranding=1&amp;playsinline=1" title="I asked my students the hard questions" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="results">
+        <div class="res reveal"><div class="who">Shin</div><div class="num">+$16,405</div><p>21, in college. Blew up his savings on options. Now up $16,405.</p></div>
+        <div class="res reveal"><div class="who">Mani</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div><p>Trades part-time. From &minus;$1,200 in October to +$20,000 in November, and kept his job.</p></div>
+        <div class="res reveal"><div class="who">Mike</div><div class="num">$6,750 payout</div><p>An $18,452 day, then his first payout: $6,750.</p></div>
       </div>
     </div>
   </section>
