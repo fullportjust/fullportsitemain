@@ -372,6 +372,46 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
   .sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;text-align:center;font-family:var(--f-display);font-weight:700;font-size:16px;color:#06210f;background:var(--green);border-radius:14px;padding:14px;box-shadow:0 12px 30px -10px rgba(0,0,0,.8);transform:translateY(140%);transition:transform .25s}
   .sticky-cta.on{transform:none}
 }
+
+/* ---- proof wall: quote/number paired with the real screenshot ---- */
+.pw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start;margin-top:32px;text-align:left}
+.pw-list{display:flex;flex-direction:column;gap:6px}
+.pw-row{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:13px 16px;border-radius:12px;border:1px solid transparent;transition:background .15s,border-color .15s}
+.pw-row:hover{background:#12171d}
+.pw-row:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.pw-row.on{background:var(--surface);border-color:rgba(18,226,124,.4)}
+.pw-q{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,21px);line-height:1.22;color:var(--text)}
+.pw-q.qt{font-weight:500;font-style:italic}
+.pw-who{grid-column:1;font-size:14px;color:var(--muted)}
+.pw-amt{grid-row:1/3;grid-column:2;font-family:'JetBrains Mono',ui-monospace,monospace;color:var(--green);font-size:15px;white-space:nowrap}
+.pw-panel{position:sticky;top:90px;background:var(--surface);border:1px solid var(--line2);border-radius:18px;padding:18px}
+.pw-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font-size:14px;color:var(--muted)}
+.pw-ph b{color:var(--text);font-weight:600}
+.pw-tag{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px}
+.pw-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.pw-shot{background:#1e2124;border-radius:12px;min-height:380px;display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden}
+.pw-shot img{max-width:100%;max-height:500px;border-radius:6px;display:block}
+.pw-shot img.in{animation:pwin .25s ease}
+@keyframes pwin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pw-pc,.pw-c{margin-top:12px;font-size:15px;color:var(--text)}
+.pw-pc i,.pw-c i{font-style:normal;color:var(--muted)}
+.pw-inl,.pw-more{display:none}
+@media (max-width:860px){
+.pw{grid-template-columns:minmax(0,1fr);margin-top:10px}
+.pw-list{gap:3px}
+.pw-panel{display:none}
+.pw-row{padding:8px 12px}
+.pw-q{font-size:16.5px}
+.pw-who{font-size:13px}
+.pw-inl{grid-column:1/-1;margin-top:8px;background:#1e2124;border-radius:10px;padding:8px}
+.pw-row.on .pw-inl{display:block}
+.pw-inl img{width:100%;max-height:340px;object-fit:contain;border-radius:6px;display:block}
+.pw-c{display:block;margin-top:8px;font-size:14px}
+.pw.cut .pw-row:nth-child(n+5){display:none}
+.pw.cut .pw-more{all:unset;display:block;box-sizing:border-box;cursor:pointer;text-align:center;padding:12px;border:1px solid var(--line2);border-radius:12px;color:var(--green);font-weight:600;font-size:15px;margin-top:4px}
+}
+@media (max-width:860px){.pw-c{display:none!important}} /* waitlist: keep mobile under 5 screens */
+@media (prefers-reduced-motion:reduce){.pw-shot img.in{animation:none}.pw-row{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -451,17 +491,20 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
         <div class="kicker">Student results &middot; December 2026</div>
         <h2>December's wins, straight from our Discord.</h2>
       </div>
-      <p class="swipe-hint" style="display:none;margin:10px 0 12px;font-family:var(--f-mono);font-size:12px;color:var(--muted)">Swipe for more &rarr;</p>
-      <div class="wall">
-        <figure class="reveal"><img src="/img/proof/dec-shin-17001.jpg" alt="Shin, Dec 10: Total net P&amp;L: $17,001" /><figcaption><span>Shin, Dec 10</span> Total net P&amp;L: <b>$17,001</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike, Dec 9: Payout: $6,750" /><figcaption><span>Mike, Dec 9</span> Payout: <b>$6,750</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani, Dec 1: Payout request: $3,150" /><figcaption><span>Mani, Dec 1</span> Payout request: <b>$3,150</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/dec-david-payout-3000.jpg" alt="David, Dec 9: Payout: $3,000" /><figcaption><span>David, Dec 9</span> Payout: <b>$3,000</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/dec-macmoney-iwm-2620.jpg" alt="MacMoney, Dec 10: IWM puts: +$2,620" /><figcaption><span>MacMoney, Dec 10</span> IWM puts: <b>+$2,620</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/dec-thespartan-week-1183.jpg" alt="thespartan, Dec 10: First week: +$1,183" /><figcaption><span>thespartan, Dec 10</span> First week: <b>+$1,183</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/dec-alex-nvda-400.jpg" alt="Alex, Dec 17: NVDA calls: +$400" /><figcaption><span>Alex, Dec 17</span> NVDA calls: <b>+$400</b></figcaption></figure>
-        <figure class="reveal"><img src="/img/proof/dec-adrian-hood-360.jpg" alt="Adrian, Dec 17: HOOD calls: +$360" /><figcaption><span>Adrian, Dec 17</span> HOOD calls: <b>+$360</b></figcaption></figure>
-      </div>
+      <div class="pw cut">
+<div class="pw-list">
+<button type="button" class="pw-row on" data-img="/img/proof/dec-shin-17001.jpg" data-n="Shin" data-d="Dec 10"><span class="pw-q">$17,001 total P&amp;L.</span><span class="pw-who">Shin · Dec 10</span><span class="pw-amt">+$17,001</span><span class="pw-inl"><img src="/img/proof/dec-shin-17001.jpg" alt="Shin's screenshot from our Discord, Dec 10" /><span class="pw-c">Posted his all-time dashboard with two words: <i>“b2b lol”</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/mike-payout-6750.jpg" data-n="Mike" data-d="Dec 9"><span class="pw-q">$6,750 payout.</span><span class="pw-who">Mike · Dec 9</span><span class="pw-amt">$6,750</span><span class="pw-inl"><img src="/img/proof/mike-payout-6750.jpg" alt="Mike's screenshot from our Discord, Dec 9" loading="lazy" /><span class="pw-c">His payout report: <i>first payout, $6,750, 66% win rate.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/dec-macmoney-iwm-2620.jpg" data-n="MacMoney" data-d="Dec 10"><span class="pw-q qt">“Another day another dollar.”</span><span class="pw-who">MacMoney · Dec 10</span><span class="pw-amt">+$2,620</span><span class="pw-inl"><img src="/img/proof/dec-macmoney-iwm-2620.jpg" alt="MacMoney's screenshot from our Discord, Dec 10" loading="lazy" /><span class="pw-c">Two IWM $267 put fills, <i>+$2,200 and +$420.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/dec-thespartan-week-1183.jpg" data-n="thespartan" data-d="Dec 10"><span class="pw-q qt">“One week into and alr booked $1183 in profits”</span><span class="pw-who">thespartan · Dec 10</span><span class="pw-amt">+$1,183</span><span class="pw-inl"><img src="/img/proof/dec-thespartan-week-1183.jpg" alt="thespartan's screenshot from our Discord, Dec 10" loading="lazy" /><span class="pw-c">Photo of his screen, <i>one week in.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/mani-payout-3150.jpg" data-n="Mani" data-d="Dec 1"><span class="pw-q">$3,150 payout.</span><span class="pw-who">Mani · Dec 1</span><span class="pw-amt">$3,150</span><span class="pw-inl"><img src="/img/proof/mani-payout-3150.jpg" alt="Mani's screenshot from our Discord, Dec 1" loading="lazy" /><span class="pw-c">Payout request on a $45K account, <i>Dec 1.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/dec-david-payout-3000.jpg" data-n="David" data-d="Dec 9"><span class="pw-q">$3,000 payout.</span><span class="pw-who">David · Dec 9</span><span class="pw-amt">$3,000</span><span class="pw-inl"><img src="/img/proof/dec-david-payout-3000.jpg" alt="David's screenshot from our Discord, Dec 9" loading="lazy" /><span class="pw-c">Payout <i>processing, $3,000.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/dec-alex-nvda-400.jpg" data-n="Alex" data-d="Dec 17"><span class="pw-q">+$400 on NVDA calls.</span><span class="pw-who">Alex · Dec 17</span><span class="pw-amt">+$400</span><span class="pw-inl"><img src="/img/proof/dec-alex-nvda-400.jpg" alt="Alex's screenshot from our Discord, Dec 17" loading="lazy" /><span class="pw-c">10 NVDA $160 calls from $0.22 to $0.62, <i>+181%.</i></span></span></button>
+<button type="button" class="pw-row" data-img="/img/proof/dec-adrian-hood-360.jpg" data-n="Adrian" data-d="Dec 17"><span class="pw-q qt">“Thanks @FPU.J”</span><span class="pw-who">Adrian · Dec 17</span><span class="pw-amt">+$360</span><span class="pw-inl"><img src="/img/proof/dec-adrian-hood-360.jpg" alt="Adrian's screenshot from our Discord, Dec 17" loading="lazy" /><span class="pw-c">Sold 3 HOOD $70 calls at $5.80, <i>+$360 realized.</i></span></span></button>
+<button type="button" class="pw-more">See all 8 →</button>
+</div>
+<aside class="pw-panel" aria-live="polite"><div class="pw-ph"><span><b class="pw-pn">Shin</b> · <span class="pw-pd">Dec 10</span></span><span class="pw-tag">#post-profits</span></div><div class="pw-shot"><img class="pw-pi" src="/img/proof/dec-shin-17001.jpg" alt="Shin's screenshot from our Discord" /></div><div class="pw-pc">Posted his all-time dashboard with two words: <i>“b2b lol”</i></div></aside>
+</div>
     </div>
   </section>
 
@@ -676,6 +719,17 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
     var seen=true;new IntersectionObserver(function(e){seen=e[0].isIntersecting;c.classList.toggle('on',!seen&&window.scrollY>300);},{threshold:0}).observe(f);
     window.addEventListener('scroll',function(){c.classList.toggle('on',!seen&&window.scrollY>300);},{passive:true});
     c.addEventListener('click',function(ev){ev.preventDefault();document.getElementById('signup').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){var i=document.getElementById('fname');if(i)i.focus({preventScroll:true});},600);});})();
+</script>
+<script>
+(function(){document.querySelectorAll('.pw').forEach(function(w){
+var rows=[].slice.call(w.querySelectorAll('.pw-row')),pn=w.querySelector('.pw-pn'),pd=w.querySelector('.pw-pd'),pi=w.querySelector('.pw-pi'),pc=w.querySelector('.pw-pc'),more=w.querySelector('.pw-more');
+var cur=0,auto=true,vis=false,desk=function(){return matchMedia('(min-width:861px)').matches};
+function show(i){if(i===cur&&rows[i].classList.contains('on'))return;cur=i;rows.forEach(function(b,j){b.classList.toggle('on',j===i)});var b=rows[i];pn.textContent=b.dataset.n;pd.textContent=b.dataset.d;pi.src=b.dataset.img;pi.alt=b.dataset.n+"'s screenshot from our Discord";pc.innerHTML=b.querySelector('.pw-c').innerHTML;pi.classList.remove('in');void pi.offsetWidth;pi.classList.add('in')}
+rows.forEach(function(b,i){b.addEventListener('mouseenter',function(){if(desk()){auto=false;show(i)}});b.addEventListener('click',function(){auto=false;if(!desk()&&cur===i&&b.classList.contains('on')){b.classList.remove('on')}else show(i)})});
+if(more)more.addEventListener('click',function(){w.classList.remove('cut')});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&desk())rows.forEach(function(b){var im=new Image();im.src=b.dataset.img})},{threshold:.2}).observe(w);
+setInterval(function(){if(auto&&vis&&desk()&&!document.hidden)show((cur+1)%rows.length)},3500);
+})})();
 </script>
 </body>
 </html>
