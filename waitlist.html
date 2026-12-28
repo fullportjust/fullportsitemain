@@ -412,6 +412,19 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 }
 @media (max-width:860px){.pw-c{display:none!important}} /* waitlist: keep mobile under 5 screens */
 @media (prefers-reduced-motion:reduce){.pw-shot img.in{animation:none}.pw-row{transition:none}}
+
+.hero-grid.v2 .hp-copy h1{font-size:clamp(34px,3.9vw,48px)}
+.hero .firstpick{margin:10px 0 0;font-size:15px;color:var(--gold);font-weight:600}
+@media (max-width:860px){
+  .hero .firstpick{font-size:13.5px;margin:6px 0 0;line-height:1.4}
+  .stories{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-top:14px;scrollbar-width:none}
+  .stories::-webkit-scrollbar{display:none}
+  .story{flex:0 0 86%;scroll-snap-align:start}
+  .story .res-top{padding:10px 12px 8px}
+  .faqs{margin-top:12px;gap:6px}
+  .faqs details{padding:12px 14px}
+  .faqs summary{font-size:15px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -422,6 +435,9 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Event", "name": "January 2027 Full Port Trading Mastermind", "description": "Free 4-week live trading cohort with Justin and Kenny. Kicks off live on YouTube.", "startDate": "2027-01-10T15:00:00-08:00", "endDate": "2027-02-05T23:59:00-08:00", "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "VirtualLocation", "url": "https://youtube.com/live/JV-YnoHDJvM"}, "organizer": {"@type": "Organization", "name": "Full Port University", "url": "https://www.fullportuniversity.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.fullportuniversity.com/waitlist"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this a sales pitch?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 4 weeks are free: every class, every lesson, every replay. At the end we show paid options for people who want more, and you can say no."}}, {"@type": "Question", "name": "Do I need experience?", "acceptedAnswer": {"@type": "Answer", "text": "No. Week one starts at how the market works and your first chart."}}, {"@type": "Question", "name": "Where do I watch?", "acceptedAnswer": {"@type": "Answer", "text": "Live on Justin's YouTube, Sun Jan 10 at 3 PM PT. After that, classes run in our Discord."}}, {"@type": "Question", "name": "Is there a replay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but only for a few days. Live is where you can ask questions."}}]}
 </script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -449,8 +465,9 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
       </div>
       <div class="reveal hp-copy" id="signup">
         <span class="tag">January 2027 Full Port Trading Mastermind &middot; Free 4-week cohort</span>
-        <h1>Learn to trade in <span class="g">1 hour a day.</span> Free for 4 weeks.</h1>
+        <h1>Blew an account? Learn to trade <span class="g">1 hour a day.</span> Free for 4 weeks.</h1>
         <p class="lede v2">We're taking 100 traders for January. Live classes with Justin and Kenny. Kicks off on YouTube Sun, Jan 10 at 3 PM PT.</p>
+        <p class="firstpick">Everyone in the January cohort gets first pick for the next cohort and Inner Circle spots.</p>
         <div class="card v2">
           <div class="seats"><span>Limited to</span><span><b>100</b> traders</span></div>
           <div id="formView">
@@ -505,6 +522,21 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 </div>
 <aside class="pw-panel" aria-live="polite"><div class="pw-ph"><span><b class="pw-pn">Shin</b> · <span class="pw-pd">Dec 10</span></span><span class="pw-tag">#post-profits</span></div><div class="pw-shot"><img class="pw-pi" src="/img/proof/dec-shin-17001.jpg" alt="Shin's screenshot from our Discord" /></div><div class="pw-pc">Posted his all-time dashboard with two words: <i>“b2b lol”</i></div></aside>
 </div>
+    </div>
+  </section>
+
+  <!-- STUDENT STORIES -->
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kicker">Student stories</div>
+        <h2>Hear it from them.</h2>
+      </div>
+      <div class="stories">
+        <div class="story reveal"><div class="res-top"><div class="who">Shin · 21, in college</div><div class="num">Up $16,405</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/wf8TuWBjC0o?rel=0" title="Shin: 21, in college, up $16,405" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+        <div class="story reveal"><div class="res-top"><div class="who">Mani · kept his job</div><div class="num"><span class="neg">&minus;$1,200</span><span class="arr">&rarr;</span>+$20,000</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/IZQsAhVqmtw?rel=0" title="Mani: kept his job, went from down $1,200 to up $20,000" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+        <div class="story reveal"><div class="res-top"><div class="who">Mike · funded account</div><div class="num">$6,750 payout</div></div><div class="vv"><iframe src="https://www.youtube-nocookie.com/embed/5TQ5XEO_fE4?rel=0" title="Mike: $6,750 payout from his funded account" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+      </div>
     </div>
   </section>
 
@@ -569,6 +601,22 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
         <div class="step reveal"><div class="when">Today</div><div><h3>Sign up</h3><p>Add your name and email. We send you the live link and reminders.</p></div></div>
         <div class="step reveal"><div class="when">Sun, Jan 10</div><div><h3>Live stream</h3><p>We kick off live on YouTube at 3 PM PT and walk you through the 4 weeks.</p></div></div>
         <div class="step reveal"><div class="when">Jan 11 &ndash; Feb 5</div><div><h3>4-week cohort</h3><p>100 traders, live classes with Justin and Kenny, about 1 hour a day at the open.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kicker">Questions</div>
+        <h2>Before you sign up.</h2>
+      </div>
+      <div class="faqs">
+        <details class="reveal"><summary>Is this a sales pitch?</summary><p>No. The 4 weeks are free: every class, every lesson, every replay. At the end we show paid options for people who want more, and you can say no.</p></details>
+        <details class="reveal"><summary>Do I need experience?</summary><p>No. Week one starts at how the market works and your first chart.</p></details>
+        <details class="reveal"><summary>Where do I watch?</summary><p>Live on Justin&#39;s YouTube, Sun Jan 10 at 3 PM PT. After that, classes run in our Discord.</p></details>
+        <details class="reveal"><summary>Is there a replay?</summary><p>Yes, but only for a few days. Live is where you can ask questions.</p></details>
       </div>
     </div>
   </section>
