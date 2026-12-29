@@ -425,6 +425,21 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
   .faqs details{padding:12px 14px}
   .faqs summary{font-size:15px}
 }
+
+/* hero: single column, VSL on top, form right under */
+.hero-solo{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+.hs-head{text-align:center}
+.hero .hs-head h1{font-size:clamp(32px,4.6vw,54px);margin:0}
+.hs-q{margin:10px 0 0;font-family:var(--f-head,'Space Grotesk'),sans-serif;font-weight:600;font-size:clamp(17px,2vw,22px);color:#C6D0DA}
+.hs-q .g{color:var(--green)}
+.hero-solo .hp-copy{max-width:600px;width:100%;margin:0 auto}
+.hero .hs-lede{margin-top:16px;text-align:center}
+@media (max-width:860px){
+  .hero-solo{gap:14px}
+  .hero .hs-head h1{font-size:28px!important}
+  .hs-q{font-size:16px;margin-top:6px}
+  .hero .hs-lede{font-size:14.5px;margin-top:12px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -456,17 +471,17 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
 <main>
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap hero-grid v2">
+    <div class="wrap hero-solo">
+      <div class="reveal hs-head">
+        <h1>Free 100-Trader January Cohort.</h1>
+        <p class="hs-q">New to trading? Blew an account? <span class="g">Tired of losing money?</span></p>
+      </div>
       <div class="reveal hp-vid">
         <div class="vslot" id="salesVideo">
-          <!-- SALES VIDEO: replace this placeholder with the embed when uploaded -->
-          <div class="ph"><div class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#06210f"><path d="M8 5v14l11-7z"/></svg></div><span>Video coming soon</span></div>
+          <iframe src="https://www.youtube-nocookie.com/embed/Xcodehs-iuM?rel=0" title="Free 100-Trader January Cohort – 7-Figure Trader Teaches" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>
       </div>
       <div class="reveal hp-copy" id="signup">
-        <span class="tag">January 2027 Full Port Trading Mastermind &middot; Free 4-week cohort</span>
-        <h1>New to trading? Blew an account? <span class="g">Tired of losing money?</span></h1>
-        <p class="lede v2">I'm taking 100 serious traders this January and teaching you step by step how to trade. Live classes with me and Kenny, about 1 hour a day, free for 4 weeks. To lock in your spot, you have to show up live on my YouTube on Sun, Jan 10 at 3 PM PT.</p>
         <div class="card v2">
           <div class="seats"><span>Limited to</span><span><b>100</b> traders</span></div>
           <div id="formView">
@@ -496,6 +511,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
             <a class="btn btn--primary live" href="https://youtube.com/live/JV-YnoHDJvM" target="_blank" rel="noopener">Open the live stream &rarr;</a>
           </div>
         </div>
+        <p class="lede v2 hs-lede">I'm taking 100 serious traders this January and teaching you step by step how to trade. Live classes with me and Kenny, about 1 hour a day, free for 4 weeks. To lock in your spot, you have to show up live on my YouTube on Sun, Jan 10 at 3 PM PT.</p>
       </div>
     </div>
   </section>
