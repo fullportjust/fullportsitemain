@@ -19,6 +19,12 @@
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1450596791468778');fbq('track','PageView');</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1450596791468778&ev=PageView&noscript=1"/></noscript>
+<script>
+/* Meta Lead: fires only after a real form submit (?s=1), once; then s=1 is stripped so a reload doesn't count again */
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('s')!=='1')return;
+if(window.fbq)fbq('track','Lead',{content_name:'January Mastermind Waitlist'});
+q.delete('s');var u=location.pathname+(q.toString()?'?'+q.toString():'')+location.hash;history.replaceState(null,'',u);}catch(e){}})();
+</script>
 
 <style>
 @font-face{font-family:'Space Grotesk';font-weight:600;font-display:swap;src:url(/fonts/spacegrotesk-600-latin.woff2) format('woff2')}
@@ -158,6 +164,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted2);font-
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  var _pb=document.getElementById('playbookBtn'); if(_pb) _pb.addEventListener('click',function(){ try{ if(window.fbq) fbq('track','InitiateCheckout',{value:27,currency:'USD',content_name:'FPU Playbook Early Access'}); }catch(e){} });
   // show the SMS reminder note only if they opted into texts on the waitlist form
   try{ if(new URLSearchParams(location.search).get('sms')==='1'){ var _n=document.getElementById('smsNote'); if(_n) _n.style.display='block'; } }catch(e){}
   // Live datetime: Sun Jan 10 2027, 3:00-4:30pm PT (23:00-00:30 UTC) - YouTube Live

@@ -494,9 +494,9 @@ footer{border-top:1px solid var(--line);padding:46px 0 30px;margin-top:18px}
       if(rawPhone && !validPhone(phone)){ err.textContent='Please enter a valid mobile number'; err.style.display='block'; return; }
       var btn=form.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Reserving your seat...';
       function onDone(){
-        try{ if(window.fbq) fbq('track','Lead'); }catch(e){}
+        // Meta Lead now fires on /mastermind/thanks
         try{ if(window.gtag) gtag('event','sign_up',{method:'waitlist'}); }catch(e){}
-        try { window.location.assign('/mastermind/thanks' + (smsOptin ? '?sms=1' : '')); return; } catch(e){}
+        try { window.location.assign('/mastermind/thanks?s=1' + (smsOptin ? '&sms=1' : '')); return; } catch(e){}
         document.getElementById(formViewId).style.display='none';
         document.getElementById(successViewId).style.display='block';
       }
